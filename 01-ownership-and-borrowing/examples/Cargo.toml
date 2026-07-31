@@ -1,0 +1,16 @@
+[package]
+name = "ownership_examples"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "move_semantics"
+path = "src/bin/move_semantics.rs"
+
+[[bin]]
+name = "borrowing"
+path = "src/bin/borrowing.rs"
+
+[[bin]]
+name = "slices_and_lifetimes"
+path = "src/bin/slices_and_lifetimes.rs"

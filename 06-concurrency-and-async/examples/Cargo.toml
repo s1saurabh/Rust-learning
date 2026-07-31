@@ -1,0 +1,15 @@
+[package]
+name = "concurrency_examples"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "threads_channels"
+path = "src/bin/threads_channels.rs"
+
+[[bin]]
+name = "async_demo"
+path = "src/bin/async_demo.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }

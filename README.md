@@ -1,18 +1,103 @@
-# Rust Learning Path
+# Rust Learning (Rust From Scratch)
 
-Welcome to the comprehensive Rust Learning Path. This repository is designed to take you from a beginner to a proficient Rust programmer through a structured, modular, and project-based curriculum.
+> Ownership, traits, and fearless concurrency for engineers who already know Java, Python, or Go.  
+> GitHub: **[saurabhahuja71/Rust-learning](https://github.com/saurabhahuja71/Rust-learning)**  
+> Sister repo: **[ruby-from-scratch](https://github.com/saurabhahuja71/ruby-from-scratch)** · Path hub (local sibling): `ruby-rust-from-scratch`
 
-## Curriculum Structure
+Rust is the language that refuses to let your bugs ship. There is no GC, no data races in safe code, and a compiler that reads like a pedantic senior pair-programmer.
 
-- **01_basics**: Fundamentals (Variables, Types, Functions, Control Flow)
-- **02_memory_management**: Ownership, Borrowing, Lifetimes
-- **03_data_structures**: Structs, Enums, Options, Results
-- **04_error_handling**: Result, Option, `?` operator, custom errors
-- **05_cli_projects**: Integration of O'Reilly-style projects (e.g., `echor`, `catr`) as capstone exercises.
+This curriculum assumes you already know how to program. We spend our energy on **ownership**, **traits**, **Result/Option**, iterators, async, and smart pointers — the concepts that feel alien coming from GC languages.
 
-## How to use this path
-Start from `01_basics` and progress sequentially. Each module contains:
-- `README.md`: Explaining the concepts.
-- `src/`: Code examples.
-- `exercises/`: Challenges for the learner to complete.
-- `tests/`: Verification for the exercises.
+---
+
+## Prerequisites
+
+- Comfortable in Java, Python, Go, or similar
+- Terminal + Git + editor with **rust-analyzer** recommended
+- See [00-setup/rust-setup.md](./00-setup/rust-setup.md)
+
+---
+
+## How to use this repository
+
+1. Complete setup (`rustup`, `cargo`)  
+2. Chapters **in order** — ownership first is non-negotiable  
+3. Type examples; read every compiler error  
+4. Exercises before `solutions/`  
+5. Ship a project from `projects/`  
+
+### Suggested pace
+
+| Pace | Schedule |
+|------|----------|
+| **Intensive** | 1 chapter/day; re-read ownership if needed (~2–3 weeks) |
+| **Steady** | Ownership week + one chapter every 2–3 days (~5 weeks) |
+| **After Ruby** | Follow hub Option A |
+
+---
+
+## Table of contents
+
+| # | Chapter | Run |
+|---|---------|-----|
+| 0 | [Setup](./00-setup/rust-setup.md) | `rustc --version` |
+| 1 | [Ownership & borrowing](./01-ownership-and-borrowing/README.md) | `cargo run` in chapter examples |
+| 2 | [Structs, enums, match](./02-structs-enums-and-pattern-matching/README.md) | `cargo run` |
+| 3 | [Traits & generics](./03-traits-and-generics/README.md) | `cargo run` |
+| 4 | [Result & Option](./04-error-handling-with-result-option/README.md) | `cargo run` |
+| 5 | [Collections & iterators](./05-collections-and-iterators/README.md) | `cargo run` |
+| 6 | [Concurrency & async](./06-concurrency-and-async/README.md) | `cargo run` |
+| 7 | [Smart pointers & memory](./07-smart-pointers-and-memory/README.md) | `cargo run` |
+| P | [Projects](./projects/README.md) | `cargo run` per project |
+
+---
+
+## Learning path link
+
+→ **[ruby-rust-from-scratch](../ruby-rust-from-scratch/README.md)**
+
+Compare with Ruby: **[ruby-from-scratch](../ruby-from-scratch/README.md)**
+
+---
+
+## How to run examples
+
+Each chapter with code has a small Cargo project under `examples/` or is a multi-bin crate.
+
+```bash
+# Ownership chapter
+cd 01-ownership-and-borrowing/examples
+cargo run --bin move_semantics
+cargo run --bin borrowing
+
+# Projects
+cd projects/cli-todo && cargo run -- list
+cd projects/grep-lite && cargo run -- error Cargo.toml
+cd projects/async-fetcher && cargo run
+```
+
+**Edition:** 2021 (compatible with newer editions as they stabilize). Prefer a recent stable toolchain (1.70+).
+
+---
+
+## Repository layout
+
+```text
+rust-from-scratch/
+├── README.md
+├── 00-setup/
+├── 01-ownership-and-borrowing/ … 07-smart-pointers-and-memory/
+├── projects/
+├── solutions/
+└── .gitignore
+```
+
+---
+
+## Contribution
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+## License
+
+MIT

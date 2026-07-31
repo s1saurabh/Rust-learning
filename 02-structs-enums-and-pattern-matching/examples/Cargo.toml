@@ -1,0 +1,12 @@
+[package]
+name = "structs_enums_examples"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "structs"
+path = "src/bin/structs.rs"
+
+[[bin]]
+name = "enums_match"
+path = "src/bin/enums_match.rs"
