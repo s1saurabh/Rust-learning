@@ -111,4 +111,4 @@ cargo run -- Ada
 
 **Next:** [../01-ownership-and-borrowing/README.md](../01-ownership-and-borrowing/README.md)
 
-**Hub:** [ruby-rust-from-scratch](../../ruby-rust-from-scratch/00-setup/overview.md)
+**Hub:** [learning-path · Ruby & Rust setup](https://github.com/saurabhahuja71/learning-path/blob/main/tracks/ruby-and-rust/00-setup/overview.md)

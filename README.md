@@ -2,7 +2,8 @@
 
 > Ownership, traits, and fearless concurrency for engineers who already know Java, Python, or Go.  
 > GitHub: **[saurabhahuja71/Rust-learning](https://github.com/saurabhahuja71/Rust-learning)**  
-> Sister repo: **[ruby-from-scratch](https://github.com/saurabhahuja71/ruby-from-scratch)** · Path hub (local sibling): `ruby-rust-from-scratch`
+> Sister repo: **[ruby-from-scratch](https://github.com/saurabhahuja71/ruby-from-scratch)** · Path hub: **[learning-path](https://github.com/saurabhahuja71/learning-path)**  
+> Track map & comparisons: [learning-path/tracks/ruby-and-rust](https://github.com/saurabhahuja71/learning-path/tree/main/tracks/ruby-and-rust)
 
 Rust is the language that refuses to let your bugs ship. There is no GC, no data races in safe code, and a compiler that reads like a pedantic senior pair-programmer.
 
@@ -54,9 +55,10 @@ This curriculum assumes you already know how to program. We spend our energy on 
 
 ## Learning path link
 
-→ **[ruby-rust-from-scratch](../ruby-rust-from-scratch/README.md)**
+→ **[learning-path · Ruby & Rust track](https://github.com/saurabhahuja71/learning-path/tree/main/tracks/ruby-and-rust)**  
+→ Hub home: **[saurabhahuja71/learning-path](https://github.com/saurabhahuja71/learning-path)**
 
-Compare with Ruby: **[ruby-from-scratch](../ruby-from-scratch/README.md)**
+Compare with Ruby: **[ruby-from-scratch](https://github.com/saurabhahuja71/ruby-from-scratch)**
 
 ---
 

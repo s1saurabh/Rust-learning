@@ -8,4 +8,4 @@
 
 ## Hub capstones
 
-[ruby-rust-from-scratch/04-real-world-projects](../../ruby-rust-from-scratch/04-real-world-projects/README.md)
+[learning-path capstones](https://github.com/saurabhahuja71/learning-path/tree/main/tracks/ruby-and-rust/04-real-world-projects)
