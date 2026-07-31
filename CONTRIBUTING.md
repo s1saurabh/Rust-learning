@@ -1,5 +1,7 @@
 # Contributing to rust-from-scratch
 
+Maintainer: [www.onenova.in](http://www.onenova.in) · [@saurabhahuja71](https://github.com/saurabhahuja71)
+
 1. All examples must compile on stable Rust, edition 2021+.  
 2. Prefer idiomatic code; mark intentional panics/`unwrap` in learning demos.  
 3. Keep Java/Python/Go comparisons precise.  

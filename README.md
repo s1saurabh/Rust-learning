@@ -100,6 +100,14 @@ rust-from-scratch/
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
+## Author
+
+**Saurabh Ahuja** ([@saurabhahuja71](https://github.com/saurabhahuja71))
+
+- Website: [www.onenova.in](http://www.onenova.in)
+- Learning hub: [learning-path](https://github.com/saurabhahuja71/learning-path)
+- LinkedIn: [saurabhahuja71](https://linkedin.com/in/saurabhahuja71)
+
 ## License
 
 MIT
